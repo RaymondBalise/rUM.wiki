@@ -1,7 +1,7 @@
 Unit tests for this project are at best weird.  Rays checking code is:
 
 ```r
-remotes::install_github('RaymondBalise/rUM@dev2')
+remotes::install_github('RaymondBalise/rUM@dev')
 # remotes::install_github('RaymondBalise/rUM')
 ```
  
@@ -18,7 +18,7 @@ rUM::make_project('~/Desktop/rum_rmd_ex', type = 'R', example = TRUE)
 ```
 
 
-# rUM::make_package
+# make_package
 Follow instructions below then render vignette and check package with 
 
 ```r
@@ -56,7 +56,7 @@ install(build_vignettes = T)
 ```
 
 
-# rUM::write_slides into a package
+# write_slides into a package
 
 ```r
 setwd("~/Desktop/rumqpkg") # point into a package
@@ -64,12 +64,15 @@ rUM::write_slides('test_slides', template = 'none')  # should throw the warning
 rUM::write_slides('test_slides', path = 'inst', template = 'none')
 ```
 
-# find & show slides
+# find & show_slides
+
+```r
 install(build_vignettes = TRUE)
 rUM::find_slides("rumqpkg")
 rUM::find_slides("rumqpkg") |> rUM::show_slides()
+```
 
-# rUM::write_slides
+# write_slides
 
 ```r
 rUM::write_slides('testSlides', path='~/Desktop/', template = 'none')
@@ -77,9 +80,9 @@ rUM::write_slides('test_slides_um', path='~/Desktop/', new_folder = 'slides_um',
 rUM::write_slides('test_slides_rmed', path='~/Desktop/', new_folder = 'slides_rmed', template = 'rmed2025')
 ```
 
-# rUM::write_quarto
+# write_quarto
 
 ```r
-rUM::write_quarto('~/Desktop/test_quarto')
+rUM::write_quarto('~/Desktop/test_quarto') # should throw error
 rUM::write_quarto('test_quarto', path = '~/Desktop/')
 ```
